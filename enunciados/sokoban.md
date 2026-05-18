@@ -84,7 +84,6 @@ Fazer um estudo comparativo de quanto o problema cresce quando usamos grids de t
 - 8 x 8
 - 16 x 16
 - 24 x 24
-- 64 x 64
 
 Rode o mesmo grid na mesma configuraçãpo para cada caso mostre o crescimento.
 
